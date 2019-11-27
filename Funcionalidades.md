@@ -1,4 +1,4 @@
-## Funcionalidades que se propusieron (27/11/2019)
+## Funcionalidades que se propusieron [(27/11/2019)](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/27-11-2019)
 
 * Recomendaciones de películas en base a otras que le gustan a un usuario
 * Trazar información de las consultas más recientes para mostrar los temas más buscados recientemente
