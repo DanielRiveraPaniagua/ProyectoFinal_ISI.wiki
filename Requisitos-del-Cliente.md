@@ -13,4 +13,7 @@ El objetivo final del proyecto consiste en crear una API REST a la que se le pue
 * Todas las partes del software llevarán sus tests. Para ello usaremos Junit y Mockito 
 * Para el control de dependencias utilizaremos Maven
 * Haremos despliegue continuo con Travis utilizando éste repositorio de github que acabará por desplegarlo en Heroku
+
+## Documentación
 * Para la documentación haremos uso de páginas en la wiki del proyecto
+* Para la organización de los trabajos haremos uso de los projectos github. Los pull request e issues están automatizados.
