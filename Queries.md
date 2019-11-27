@@ -1,4 +1,4 @@
-## Propuesta de queries del 27/11/2019
+## Propuesta de queries del [27/11/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/27-11-2019)
 
 * Películas por género
 * Actores por película
