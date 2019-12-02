@@ -2,7 +2,7 @@
 
 * Recomendaciones de películas en base a otras que le gustan a un usuario
 * Trazar información de las consultas más recientes para mostrar los temas más buscados recientemente
-* Relaciones de los actores (los que trabajan juntos más a menudo, los que trabajan en el mismo género, como de cercanos son en base a las películas en las que han trabajado)
+* Relaciones de los actores (los que trabajan juntos más a menudo, los que trabajan en el mismo género, como de cercanos son en base a las películas en las que han trabajado), software de histogramas.
 * Datos cruzados entre películas, actores, directores, guionistas ... (Qué actores han trabajado en cierta película)
 * Extraer críticas de usuarios de las películas (mostrar buenas y malas para que los usuarios valoren si les interesa)
 * Ranking de películas en base a la puntuación (por categoría, de un actor, de un director...)
