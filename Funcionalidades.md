@@ -1,6 +1,7 @@
-## Funcionalidades definidas
+## Funcionalidades definidas [(04/12/2019)]
 
-* 
+* Según el estado de ánimo del cliente, recomendar un número de películas(mirando el género y las reviews de cada película, buscando palabras concretas).
+* Según rango de duración introducido por el cliente, mostrar películas en ese rango de duración.
 
 ## Funcionalidades que se propusieron [(27/11/2019)](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/27-11-2019)
 
