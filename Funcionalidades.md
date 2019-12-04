@@ -1,4 +1,4 @@
-## Funcionalidades definidas [(04/12/2019)]
+## Funcionalidades definidas [(4/12/2019)]
 
 * Según el estado de ánimo del cliente, recomendar un número de películas(mirando el género y las reviews de cada película, buscando palabras concretas).
 * Según rango de duración introducido por el cliente, mostrar películas en ese rango de duración.
