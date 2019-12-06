@@ -1,3 +1,7 @@
+## Funcionalidad del ISSUE [#17](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/17)
+
+* Hacer que en las peticiones se pueda proporcionar un idioma y devolver el título de la película en el idioma especificado
+
 ## Funcionalidades definidas [(4/12/2019)](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/4-12-2019)
 
 * Según el estado de ánimo del cliente, recomendar un número de películas(mirando el género y las reviews de cada película, buscando palabras concretas).
