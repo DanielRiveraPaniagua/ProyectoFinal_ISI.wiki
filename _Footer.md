@@ -1,1 +1,1 @@
-https://peliculasurjc.herokuapp.com/welcome
+https://peliculasurjc.herokuapp.com
