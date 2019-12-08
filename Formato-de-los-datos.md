@@ -28,7 +28,7 @@ Donde id_pelicula es la pelicula con la que esta asociada esa entrada para este 
 
 ### title.basics
 
-{tconst(pelicula id)}	{titleType(distingue peliculas, series, episodios, etc)}	{primaryTitle}	 {originalTitle(en lenguaje original)}	{startYear}	{endYear(en caso de series, \N si es una pelicula)}	 {runtimeMinutes(duración)}	{genres(hasta 3 géneros asociados)}
+{tconst(pelicula id)}	{titleType(distingue peliculas, series, episodios, etc)}	{primaryTitle}	 {originalTitle(en lenguaje original)}	{isAdult(boolean)}  {startYear}	{endYear(en caso de series, \N si es una pelicula)}	 {runtimeMinutes(duración)}	{genres(hasta 3 géneros asociados)}
 
 ### title.crew
 
