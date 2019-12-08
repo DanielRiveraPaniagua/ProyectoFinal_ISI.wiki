@@ -1,3 +1,7 @@
+## Funcional del ISSUE [#39](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/39)
+
+* Recomendar películas según la edad del usuario, distinguiendo el campo is_adult de las bases de datos de IMDB. Funcionalidad parecida a Netflix infantil o Youtube Kids
+
 ## Funcionalidad del ISSUE [#17](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/17)
 
 * Hacer que en las peticiones se pueda proporcionar un idioma y devolver el título de la película en el idioma especificado
