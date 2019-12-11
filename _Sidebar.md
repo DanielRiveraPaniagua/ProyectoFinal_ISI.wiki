@@ -11,3 +11,5 @@
     * [27/11/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/27-11-2019)
     * [2/12/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/2-12-2019)
     * [4/12/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/4-12-2019)
+    * [11/12/19](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/11-12-19)
+
