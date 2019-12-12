@@ -1,0 +1,25 @@
+En este documento se explica detalladamente cual debe ser la arquitectura de la aplicacion web a nivel de organizacion del codigo, de acceso a la infraestructura de almacenamiento de datos y de interfaz con el usuario final. Concretamente el diagrama de arquitectura que debe de seguir la aplicacion es el siguiente:
+
+![](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/resources/DiagramaFlujo.png)
+
+### Definicion de los distintos bloques del diagrama:
+* **Capa de datos**: Se trata del subconjunto de clases cuyo fin es la obtencion de datos crudos desde la base de datos , la facilitacion de estos datos a las clases de la capa de negocio y la insercion (si fuese preciso) de nuevos datos que llegan desde la capa de negocio. La capa de negocio la comprenden los siguientes bloques:
+   - **DAOEntity**: Se trata de las clases cuyo fin es servir como contenedor de los registros provinientes de la base de datos. De este modo un objeto de tipo entidadDAO va a poder guardar un registro de la tabla asociada a dicha entidad. Por ejemplo un registro de la tabla Actores debe ser guardado en la entidad ActorDAO. Los atributos de estas entidades se corresponden con las columnas que tenga la tabla de origen de los datos.
+   - **InterfaceDAO**: Se trata de las clases que van a implementar los metodos necesarios para la conexion a la base de datos y la extraccion e insercion de datos en la misma. Estos metodos van a ser invocados desde la capa de negocio (concretamente desde las clases del bloque Service) por lo que los metodos definidos en este bloque han de ser los mismos que se definen en la API de acceso a la base de datos. Ha de definirse como minimo una interfaz por cada una de las tablas que existen y una interfaz generica de la que hereden las demas con metodos comunes para cualquier tabla.
+   - **DTOEntity**: Se trata de entidades cuya finalidad es almacenar solo algunos campos de los registros de una tabla. En esencia son como un extracto de las entidades DAO, por lo que solo son realmente utiles cuando se trata de registros con un gran numero de columnas. En principio no las utilizaremos para esta aplicacion.
+
+* **Capa de negocio**: Se trata del subconjunto de clases cuyo fin es dar servicio al usuario final, por ello atienden y realizan peticiones e implementan la mayoria de la logica de la aplicacion.
+   - **Controllers**: Su finalidad es atender peticiones del usuario a los endpoints definidos en la API REST y proporcionar una respuesta a dichas peticiones. Lo optimo es que exista un controller para cada grupo de funcionalidades bien definidas de la aplicacion.
+   - **Service**: Las clases de este bloque se invocan desde los controller para procesar datos y conformar una respuesta de acuerdo a la API REST.
+   - **Utils**: Se trata de las clases destinadas a realizar peticiones a APIs externas a la aplicacion con el fin de obtener algun tipo de dato u otro tipo de servicio. Los metodos de estas clases se invocan desde el controller. En principio no van a utilizarse ya que no vamos a incluir elementos de terceros en la aplicacion. 
+
+### Ejemplo del flujo de ejecucion de la aplicacion basado en el diagrama:
+
+Para facilitar la comprension del modelo vamos a ilustrarlo con un caso de prueba. En concreto vamos a estudiar cual seria el flujo de un usuario que desea conocer cuales son las peliculas en las que ha trabajado un actor determinado.
+
+1. El usuario realiza una peticion POST al endpoint /peliculasActor pasandole como parametro el nombre del actor.
+2. El controller encargado de manejar este endpoint (lo llamaremos ConsultasBasicasController) maneja la peticion del usuario e invoca un metodo del bloque de servicio (lo llamaremos obtenerPeliculas) que recibe como parametro el nombre de un actor y devuelve un JSON con la lista de peliculas de ese actor.
+3. El metodo obtenerPeliculas necesita los datos, ademas en la base de datos la tabla que relaciona actores con peliculas esta definida por tuplas id_actor,id_pelicula. Por tanto lo primero que hace obtenerPeliculas es invocar a un metodo que implementa la InterfaceActoresDAO para obtener un actor actor a partir de su nombre, tras esta llamada obtenerPeliculas recibe un objeto ActorDAO que contiene todos los datos que tiene ese actor en la base de datos.
+4. obtenerPeliculas saca el id del actor con el metodo getId de la clase ActorDAO, ahora solo tiene que invocar un metodo del bloque InterfaceDAO que le permita sacar todas las peliculas de un actor (pasandole la id del actor en cuestion a dicho metodo). Lo que obtenerPeliculas es una lista de objetos PeliculasDAO que contiene la informacion asociada a los registros que contienen peliculas en las que ese actor ha trabajado.
+5. Ahora obtenerPeliculas solo tiene que procesar esa lista para colocarla debidamente en un JSON y devolversela a ConsultasBasicasController que fue desde donde se le invoco.
+6. Cuando ConsultasBasicasController recibe el JSON se lo devuelve al usuario con las cabeceras adecuadas y finaliza el flujo.  
