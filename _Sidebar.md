@@ -7,6 +7,7 @@
     * [**Formato los datos**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Formato-de-los-datos)
     * [**Queries**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Queries)
     * [**Diagrama E/R**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/DiagramaEntidadRelación)
+    * [**Diagrama de arquitectura**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Diagrama-de-arquitectura-de-la-aplicacion)
 * **Transcripciones**
     * [27/11/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/27-11-2019)
     * [2/12/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/2-12-2019)
