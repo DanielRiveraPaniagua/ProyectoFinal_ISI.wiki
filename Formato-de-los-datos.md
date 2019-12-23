@@ -21,7 +21,7 @@
 	id_film '\t' id_guionista
 	
 ### relacion_pelicula_actor.txt
-	id_pelicual '\t' id_actor
+	id_pelicula '\t' id_actor
 	
 ### relacion_peliculas_generos.txt
 	id_pelicula '\t' nombre_genero
