@@ -1,18 +1,30 @@
 ## Datos Limpios
-
-**Obtenidos de los datos del cliente**
-
-### Peliculas 
-
-{id_pelicula},{Nombre},{fecha de salida}
-
-### Actores 
-
-{Apellido},{Nombre},{idpelicula}
-
-Donde id_pelicula es la pelicula con la que esta asociada esa entrada para este actor. Por tanto, en este fichero puede aparecer varias veces el mismo actor con distinto id_pelicula.
-
-***
+        * peliculas.txt
+	id_film '\t' titulo '\t' año '\t' isAdult '\t' rating '\t' numVotos '\t' duracion
+	
+	* actores.txt
+	id_actor '\t' nombre_actor '\t' año_nacimiento '\t' año_muerte
+	
+	* directores.txt
+	id_director '\t' nombre_director '\t' año_nacimiento '\t' año_muerte
+	
+	* generos.txt
+	nombre_genero
+	
+	* guionistas.txt
+	id_guionista '\t' nombre_guionista '\t' año_nacimiento '\t' año_muerte
+	
+	* relacion_directores_peliculas.txt
+	id_film '\t' id_director
+	
+	* relacion_guionistas_peliculas.txt
+	id_film '\t' id_guionista
+	
+	* relacion_pelicula_actor.txt
+	id_pelicual '\t' id_actor
+	
+	* relacion_peliculas_generos.txt
+	id_pelicula '\t' nombre_genero
 
 ## Datos sin Limpiar
 
