@@ -17,6 +17,7 @@
     | GET        | /peliculas/selectAll?actor=x  |  Devuelve una lista de todas las pelis en las que ha participado ese actor|
 
 * **Actores:**
+
     | Método     | URL                 | Función    |
     | ---------- | ----------          | ---------- |
     | GET        | /actores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
@@ -24,6 +25,7 @@
     | GET        | /actores/selectAll  |  Devuelve una lista de todos los actores|
 
 * **PeliculasActores:**
+
     | Método     | URL                 | Función    |
     | ---------- | ----------          | ---------- |
     | GET        | /actores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
