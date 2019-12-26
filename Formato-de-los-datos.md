@@ -23,7 +23,7 @@
 ### relacion_pelicula_actor.txt
 	id_pelicula '\t' id_actor
 	
-### relacion_peliculas_generos.txt
+### relacion_generos_peliculas.txt
 	id_pelicula '\t' nombre_genero
 
 ## Datos sin Limpiar
