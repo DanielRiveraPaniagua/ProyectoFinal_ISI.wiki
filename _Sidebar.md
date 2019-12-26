@@ -9,6 +9,7 @@
     * [**Diagrama E/R**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/DiagramaEntidadRelación)
     * [**Diagrama de arquitectura**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Diagrama-de-arquitectura-de-la-aplicacion)
     * [**DAO Pattern**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/DAO-Pattern)
+    * [**API Rest**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/API-Rest)
 * **Transcripciones**
     * [27/11/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/27-11-2019)
     * [2/12/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/2-12-2019)
