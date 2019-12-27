@@ -1,3 +1,7 @@
+## Funcionalidad del ISSUE [#67](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/67)
+* Filtrar películas por título. El filtrado será del tipo "empieza por", de manera que si filtramos por "Harry Potter", devolverá las 8 películas que empiezan por "Harry Potter"
+* Filtrar películas por año. Tanto por año exacto como por rango de años.
+
 ## Funcional del ISSUE [#39](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/39)
 
 * Recomendar películas según la edad del usuario, distinguiendo el campo is_adult de las bases de datos de IMDB. Funcionalidad parecida a Netflix infantil o Youtube Kids
