@@ -1,3 +1,7 @@
+##Funcionalidad del ISSUE [#70](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/70)
+*Mostrar listado de géneros que se pueden tener en las películas 
+*Filtrar por género de la película eligiendo el usuario un género en concreto; así como también saber a qué género pertenece cada película mostrando el identificador de la película y el género que le corresponde.
+
 ## Funcionalidad del ISSUE [#67](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/67)
 * Filtrar películas por título. El filtrado será del tipo "empieza por", de manera que si filtramos por "Harry Potter", devolverá las 8 películas que empiezan por "Harry Potter"
 * Filtrar películas por año. Tanto por año exacto como por rango de años.
