@@ -46,5 +46,5 @@
     | GET        | /peliculasgeneros/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /peliculasgeneros/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /peliculasgeneros/uploadGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
-    | GET        | /peliculasgeneros/selectAllGeneros  | Devuelve una lista de todos los id_peliculas y su género de la tabla PeliculasGeneros |
-    |GET         | /peliculasgeneros/selectAllPeliculasGeneros  | Devuelve una lista de las películas según el género elegido por el usuario |
+    | GET        | /peliculasgeneros/selectAll  | Devuelve una lista de todos los id_peliculas y su género de la tabla PeliculasGeneros |
+    |GET         | /peliculasgeneros/selectGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
