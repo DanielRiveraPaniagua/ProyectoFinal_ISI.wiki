@@ -31,6 +31,37 @@
     | GET        | /peliculasactores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /peliculasactores/upload   | Crear la tabla pero borra si existía para no crear conflicto |
 
+* *Directores:**
+
+    | Método     | URL                 | Función    |
+    | ---------- | ----------          | ---------- |
+    | GET        | /directores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
+    | POST       | /directores/upload   | Crear la tabla pero borra si existía para no crear conflicto 
+    | GET        | /directores/selectAll  |  Devuelve una lista de todos los directores|
+
+* **PeliculasDirectores:**
+
+    | Método     | URL                 | Función    |
+    | ---------- | ----------          | ---------- |
+    | GET        | /peliculasdirectores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
+    | POST       | /peliculasdirectores/upload   | Crear la tabla pero borra si existía para no crear conflicto |
+
+* **Guionistas:**
+
+    | Método     | URL                 | Función    |
+    | ---------- | ----------          | ---------- |
+    | GET        | /guionistas/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
+    | POST       | /guionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto 
+    | GET        | /guionistas/selectAll  |  Devuelve una lista de todos los guionistas|
+
+* **PeliculasGuionistas:**
+
+    | Método     | URL                 | Función    |
+    | ---------- | ----------          | ---------- |
+    | GET        | /peliculasguionistas/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
+    | POST       | /peliculasguionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto |
+
+
 * **Géneros:**
 
     | Método     | URL                 | Función    |
