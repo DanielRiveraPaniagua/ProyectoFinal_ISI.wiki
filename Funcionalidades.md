@@ -1,4 +1,4 @@
-## Funcionalidad del ISSUE [#72] (https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/72)
+## Funcionalidad del ISSUE [#72]
 * Realizar un filtrado de los actores por su fecha de nacimiento.
 * Filtrar a los actores por su fecha de muerte, y así poder ver los que siguen vivos y los que no.
 
