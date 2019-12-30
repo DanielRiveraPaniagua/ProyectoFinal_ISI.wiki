@@ -1,3 +1,7 @@
+## Funcionalidad del ISSUE [#72] (https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/72)
+* Realizar un filtrado de los actores por su fecha de nacimiento.
+* Filtrar a los actores por su fecha de muerte, y así poder ver los que siguen vivos y los que no.
+
 ## Funcionalidad del ISSUE [#70](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/70)
 * Mostrar listado de géneros que se pueden tener en las películas 
 * Filtrar por género de la película eligiendo el usuario un género en concreto; así como también saber a qué género pertenece cada película mostrando el identificador de la película y el género que le corresponde.
