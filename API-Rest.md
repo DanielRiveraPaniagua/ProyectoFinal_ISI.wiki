@@ -15,6 +15,7 @@
     | POST       | /peliculas/upload   | Crear la tabla pero borra si existía para no crear conflicto
     | GET        | /peliculas/selectAll                  | devuelve una lista de todas las películas |
     | GET        | /peliculas/selectAll?actor=x  |  Devuelve una lista de todas las pelis en las que ha participado ese actor|
+    | GET        | /peliculas/selectAll?select_time=</>/rangox   |  Devuelve una lista de todas las pelis mayor, menor o entre un rango de tiempo dado|
 
 * **Actores:**
 
