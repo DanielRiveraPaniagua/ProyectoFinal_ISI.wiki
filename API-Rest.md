@@ -32,7 +32,7 @@
     | GET        | /peliculasactores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /peliculasactores/upload   | Crear la tabla pero borra si existía para no crear conflicto |
 
-* *Directores:**
+* **Directores:**
 
     | Método     | URL                 | Función    |
     | ---------- | ----------          | ---------- |
