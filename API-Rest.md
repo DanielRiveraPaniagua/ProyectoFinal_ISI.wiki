@@ -16,6 +16,8 @@
     | GET        | /peliculas/selectAll                  | devuelve una lista de todas las películas |
     | GET        | /peliculas/selectAll?actor=x  |  Devuelve una lista de todas las pelis en las que ha participado ese actor|
     | GET        | /peliculas/selectAll?time=</>/rangox   |  Devuelve una lista de todas las pelis mayor, menor o entre un rango de tiempo dado|
+    | GET        | /peliculas/searchByGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
+    |GET         | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
 
 * **Actores:**
 
@@ -76,7 +78,4 @@
     | Método     | URL                 | Función    |
     | ---------- | ----------          | ---------- |
     | GET        | /peliculasgeneros/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
-    | POST       | /peliculasgeneros/upload   | Crear la tabla pero borra si existía para no crear conflicto 
-    | GET        | /peliculasgeneros/uploadGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
-    | GET        | /peliculasgeneros/selectAll  | Devuelve una lista de todos los id_peliculas y su género de la tabla PeliculasGeneros |
-    |GET         | /peliculasgeneros/selectGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
+    | POST       | /peliculasgeneros/upload   | Crear la tabla pero borra si existía para no crear conflicto  |
