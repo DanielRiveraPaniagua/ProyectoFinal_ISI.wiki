@@ -15,10 +15,10 @@
     | POST       | /peliculas/upload   | Crear la tabla pero borra si existía para no crear conflicto
     | GET        | /peliculas/selectAll                  | devuelve una lista de todas las películas |
     | GET        | /peliculas/selectAll?actor=x  |  Devuelve una lista de todas las pelis en las que ha participado ese actor|=
-    | GET        | /peliculas/selectAll?time=> duracion  |  Devuelve una lista de todas las peliculas mayores de esa duración.|
-    | GET        | /peliculas/selectAll?time=< duracion  |  Devuelve una lista de todas las peliculas menores de esa duración.|
+    | GET        | /peliculas/selectAll?time=> duracion  |  Devuelve una lista de todas las peliculas mayores de esa duración ordenadas de menor a mayor.|
+    | GET        | /peliculas/selectAll?time=< duracion  |  Devuelve una lista de todas las peliculas menores de esa duración ordenadas de menor a mayor.|
     | GET        | /peliculas/selectAll?time= duracion  |  Devuelve una lista de todas las peliculas con esa duración.|
-    | GET        | /peliculas/selectAll?time=> duracion1-duracion2  |  Devuelve una lista de todas las peliculas dentro del rango de duracion de las peliculas(la duración1 a de ser menor que la duracion2).|
+    | GET        | /peliculas/selectAll?time=> duracion1-duracion2  |  Devuelve una lista de todas las peliculas dentro del rango de duracion de las peliculas(la duración1 a de ser menor que la duracion2) ordenadas de menor a mayor.|
     | GET        | /peliculas/searchByGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
     |GET         | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
 
