@@ -29,6 +29,9 @@
     | GET        | /actores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /actores/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /actores/selectAll  |  Devuelve una lista de todos los actores|
+    | GET        | /actores/selectActByFechaNac?fecha_nac=... | Devuelve una lista de los actores nacidos en el año fecha_nac.
+    | GET        | /actores/selectActMuertos | Devuelve una lista de los actores que han muerto ya.
+    | GET        | /actores/selectActByIntervaloNac?fecha_in=...?fecha_fin=... | Devuelve una lista de los actores nacidos entre los años fecha_in y fecha_fin.
 
 * **PeliculasActores:**
 
