@@ -24,7 +24,8 @@
     |GET         | /peliculas/ranking | Devuelve una lista de las 10 peliculas mejor valoradas y un formulario para elegir el tipo de filtro deseado |
     |GET         | /peliculas/ranking?actor=x | Devuelve una lista de las películas ordenadas por ranking del actor x elegido por el usuario |
     |GET         | /peliculas/ranking?director=x | Devuelve una lista de las películas ordenadas por ranking del director x elegido por el usuario |
-    |GET         | /peliculas/ranking?guionist=x | Devuelve una lista de las películas ordenadas por ranking del género x elegido por el usuario |
+    |GET         | /peliculas/ranking?guionista=x | Devuelve una lista de las películas ordenadas por ranking del guionista x elegido por el usuario |
+    |GET         | /peliculas/ranking?genero=x | Devuelve una lista de las películas ordenadas por ranking del género x elegido por el usuario |
     |GET         | /peliculas/calificacion | Permite elegir entre películas de niños y películas de adulto |
 
 * **Actores:**
