@@ -21,6 +21,11 @@
     | GET        | /peliculas/selectAll?time=> duracion1-duracion2  |  Devuelve una lista de todas las peliculas dentro del rango de duracion de las peliculas(la duración1 a de ser menor que la duracion2) ordenadas de menor a mayor.|
     | GET        | /peliculas/searchByGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
     |GET         | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
+    |GET         | /peliculas/ranking | Devuelve una lista de las 10 peliculas mejor valoradas y un formulario para elegir el tipo de filtro deseado |
+    |GET         | /peliculas/ranking?actor=x | Devuelve una lista de las películas ordenadas por ranking del actor x elegido por el usuario |
+    |GET         | /peliculas/ranking?director=x | Devuelve una lista de las películas ordenadas por ranking del director x elegido por el usuario |
+    |GET         | /peliculas/ranking?guionist=x | Devuelve una lista de las películas ordenadas por ranking del género x elegido por el usuario |
+    |GET         | /peliculas/calificacion | Permite elegir entre películas de niños y películas de adulto |
 
 * **Actores:**
 
