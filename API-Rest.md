@@ -11,9 +11,9 @@
 
     | Método     | URL                 | Función    |
     | ---------- | ----------          | ---------- |
-    | GET        | /peliculas/uploadTable?key=1234          | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
-    | POST       | /peliculas/upload   | Crear la tabla pero borra si existía para no crear conflicto
-    | GET        | /peliculas/selectAll                  | Devuelve una lista de todas las películas. Admite varias querys que filtran las películas que se muestran en la respuesta |
+    | GET  | /peliculas/uploadTable?key=1234 | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
+    | POST | /peliculas/upload | Crear la tabla pero borra si existía para no crear conflicto |
+    | GET  | /peliculas/selectAll | Devuelve una lista de todas las películas. Admite varias querys que filtran las películas que se muestran en la respuesta |
     | | ?titulo=x |  Lista de todas las películas cuyo título empiece por x |
     | | ?actor=x | Lista todas las películas en las que ha participado x actor |
     | | ?director=x| Lista todas las películas dirigidas por x director |
@@ -21,18 +21,18 @@
     | | ?year=x |  Lista de todas las películas que sean del año x |
     | | ?year=x-y  |  Lista de todas las películas que sean del año x al año y (ambos incluidos) |
     | | ?adultos=si/no| Elige mostrar solamente las películas de adultos (si) o no mostrarlas(no). Por defecto muestra todas |
-    | | ?time=> duracion |  Devuelve una lista de todas las peliculas mayores de esa duración ordenadas de menor a mayor.|
-    | | ?time=< duracion |  Devuelve una lista de todas las peliculas menores de esa duración ordenadas de menor a mayor.|
-    | | ?time= duracion |  Devuelve una lista de todas las peliculas con esa duración.|
-    | | ?time=> duracion1-duracion2 |  Devuelve una lista de todas las peliculas dentro del rango de duracion de las peliculas(la duración1 a de ser menor que la duracion2) ordenadas de menor a mayor.|
-    | GET        | /peliculas/searchByGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
-    |GET         | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
-    |GET         | /peliculas/ranking | Devuelve una lista de las 10 peliculas mejor valoradas y un formulario para elegir el tipo de filtro deseado |
-    |GET         | /peliculas/ranking?actor=x | Devuelve una lista de las películas ordenadas por ranking del actor x elegido por el usuario |
-    |GET         | /peliculas/ranking?director=x | Devuelve una lista de las películas ordenadas por ranking del director x elegido por el usuario |
-    |GET         | /peliculas/ranking?guionista=x | Devuelve una lista de las películas ordenadas por ranking del guionista x elegido por el usuario |
-    |GET         | /peliculas/ranking?genero=x | Devuelve una lista de las películas ordenadas por ranking del género x elegido por el usuario |
-    |GET         | /peliculas/calificacion | Permite elegir entre películas de niños y películas de adulto |
+    | | ?time=> d |  Devuelve una lista de todas las películas mayores de esa duración ordenadas de menor a mayor.|
+    | | ?time=< d |  Devuelve una lista de todas las películas menores de esa duración ordenadas de menor a mayor.|
+    | | ?time= d |  Devuelve una lista de todas las películas con esa duración.|
+    | | ?time=> d1-d2 |  Devuelve una lista de todas las películas dentro del rango de duración de las peliculas(la duración1 a de ser menor que la duracion2) ordenadas de menor a mayor.|
+    | GET  | /peliculas/ranking | Devuelve una lista de las 10 películas mejor valoradas y un formulario para elegir el tipo de filtro deseado (actor,director,guionista,genero o una combinación de varios de estos) |
+    | | ?actor=x | Lista las películas ordenadas por ranking del actor x elegido por el usuario |
+    | | ?director=x | Lista las películas ordenadas por ranking del director x elegido por el usuario |
+    | | ?guionista=x | Lista las películas ordenadas por ranking del guionista x elegido por el usuario |
+    | | ?genero=x | Devuelve una lista de las películas ordenadas por ranking del género x elegido por el usuario |
+    | GET  | /peliculas/calificacion | Permite introducir una película y ver si es o no de adultos |
+    | GET  | /peliculas/searchByGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
+    | GET  | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
 
 * **Actores:**
 
