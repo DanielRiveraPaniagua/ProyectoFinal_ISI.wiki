@@ -45,13 +45,6 @@
     | GET        | /actores/selectActMuertos | Devuelve una lista de los actores que han muerto ya.
     | GET        | /actores/selectActByIntervaloNac?fecha_in=...?fecha_fin=... | Devuelve una lista de los actores nacidos entre los años fecha_in y fecha_fin.
 
-* **PeliculasActores:**
-
-    | Método     | URL                 | Función    |
-    | ---------- | ----------          | ---------- |
-    | GET        | /peliculasactores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
-    | POST       | /peliculasactores/upload   | Crear la tabla pero borra si existía para no crear conflicto |
-
 * **Directores:**
 
     | Método     | URL                 | Función    |
@@ -59,13 +52,6 @@
     | GET        | /directores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /directores/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /directores/selectAll  |  Devuelve una lista de todos los directores|
-
-* **PeliculasDirectores:**
-
-    | Método     | URL                 | Función    |
-    | ---------- | ----------          | ---------- |
-    | GET        | /peliculasdirectores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
-    | POST       | /peliculasdirectores/upload   | Crear la tabla pero borra si existía para no crear conflicto |
 
 * **Guionistas:**
 
@@ -75,14 +61,6 @@
     | POST       | /guionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /guionistas/selectAll  |  Devuelve una lista de todos los guionistas|
 
-* **PeliculasGuionistas:**
-
-    | Método     | URL                 | Función    |
-    | ---------- | ----------          | ---------- |
-    | GET        | /peliculasguionistas/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
-    | POST       | /peliculasguionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto |
-
-
 * **Géneros:**
 
     | Método     | URL                 | Función    |
@@ -90,6 +68,27 @@
     | GET        | /generos/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /generos/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /generos/selectAll  | Devuelve una lista de todos los géneros|
+
+* **PeliculasActores:**
+
+    | Método     | URL                 | Función    |
+    | ---------- | ----------          | ---------- |
+    | GET        | /peliculasactores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
+    | POST       | /peliculasactores/upload   | Crear la tabla pero borra si existía para no crear conflicto |
+
+* **PeliculasDirectores:**
+
+    | Método     | URL                 | Función    |
+    | ---------- | ----------          | ---------- |
+    | GET        | /peliculasdirectores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
+    | POST       | /peliculasdirectores/upload   | Crear la tabla pero borra si existía para no crear conflicto |
+
+* **PeliculasGuionistas:**
+
+    | Método     | URL                 | Función    |
+    | ---------- | ----------          | ---------- |
+    | GET        | /peliculasguionistas/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
+    | POST       | /peliculasguionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto |
 
 * **PelículasGéneros:**
 
