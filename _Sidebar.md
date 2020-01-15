@@ -1,7 +1,8 @@
 ### Proyecto ISI Wiki
 
 * [**Requisitos Iniciales**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Requisitos-Iniciales)
-* [**Funcionalidades**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Funcionalidades-Finales)
+* [**Funcionalidades finales**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Funcionalidades-Finales)
+* [**Funcionalidades propuestas**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Funcionalidades-Propuestas)
 * **Documentación**
     * [**Grafos en Java**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Grafos-Java)
     * [**Formato los datos**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Formato-de-los-datos)
