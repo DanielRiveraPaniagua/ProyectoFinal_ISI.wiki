@@ -52,6 +52,10 @@
     | GET        | /directores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /directores/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /directores/selectAll  |  Devuelve una lista de todos los directores|
+    | GET        | /directores/selectDirByFechaNac?fecha_nac=... | Devuelve una lista de los directores nacidos en el año fecha_nac.
+    | GET        | /directores/selectDirMuertos | Devuelve una lista de los directores que han muerto ya.
+    | GET        | /directores/selectDirByIntervaloNac?fecha_in=...?fecha_fin=... | Devuelve una lista de los directores nacidos entre los años fecha_in y fecha_fin.
+
 
 * **Guionistas:**
 
@@ -60,6 +64,11 @@
     | GET        | /guionistas/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /guionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /guionistas/selectAll  |  Devuelve una lista de todos los guionistas|
+    | GET        | /guionistas/selectGuioByFechaNac?fecha_nac=... | Devuelve una lista de los guionistas nacidos en el año fecha_nac.
+    | GET        | /guionistas/selectGuioMuertos | Devuelve una lista de los guionistas que han muerto ya.
+    | GET        | /actores/selectGuioByIntervaloNac?fecha_in=...?fecha_fin=... | Devuelve una lista de los guionistas nacidos entre los años fecha_in y fecha_fin.
+
+
 
 * **Géneros:**
 
