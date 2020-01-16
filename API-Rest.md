@@ -20,6 +20,7 @@
     | | ?guionista=x| Lista todas las películas escritas por x guionista |
     | | ?year=x |  Lista de todas las películas que sean del año x |
     | | ?year=x-y  |  Lista de todas las películas que sean del año x al año y (ambos incluidos) |
+    | | ?idioma=x  |  Muestra las películas con el título en el idioma elegido, o el título por defecto si no está en ese idioma. Los idiomas integrados son ES (español), ES-ca (catalán), FR (francés), IT (italiano) y DE (alemán).|
     | | ?adultos=si/no| Elige mostrar solamente las películas de adultos (si) o no mostrarlas(no). Por defecto muestra todas |
     | | ?time=> d |  Devuelve una lista de todas las películas mayores de esa duración ordenadas de menor a mayor.|
     | | ?time=< d |  Devuelve una lista de todas las películas menores de esa duración ordenadas de menor a mayor.|
