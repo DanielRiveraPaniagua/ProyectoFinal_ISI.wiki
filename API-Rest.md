@@ -42,9 +42,12 @@
     | GET        | /actores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /actores/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /actores/selectAll  |  Devuelve una lista de todos los actores|
-    | GET        | /actores/selectActByFechaNac?fecha_nac=... | Devuelve una lista de los actores nacidos en el año fecha_nac.
-    | GET        | /actores/selectActMuertos | Devuelve una lista de los actores que han muerto ya.
-    | GET        | /actores/selectActByIntervaloNac?fecha_in=...?fecha_fin=... | Devuelve una lista de los actores nacidos entre los años fecha_in y fecha_fin.
+    | | ?id_act=... | Devuelve el actor con ese id |
+    | | ?name=... | Devuelve una lista de los actores con ese fullnombre |
+    | | ?fecha_nac=... | Devuelve una lista de los actores nacidos en ese año |
+    | | ?intervalo_fecha_nac=x1-x2 | Devuelve una lista de los actores nacidos entre el año x1 y x2 |
+    | | ?fecha_muer=... | Devuelve una lista de los actores muertos en ese año |
+    | | ?intervalo_fecha_muer=x1-x2 | Devuelve una lista de los actores muertos entre el año x1 y x2 |
 
 * **Directores:**
 
@@ -53,10 +56,12 @@
     | GET        | /directores/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /directores/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /directores/selectAll  |  Devuelve una lista de todos los directores|
-    | GET        | /directores/selectDirByFechaNac?fecha_nac=... | Devuelve una lista de los directores nacidos en el año fecha_nac.
-    | GET        | /directores/selectDirMuertos | Devuelve una lista de los directores que han muerto ya.
-    | GET        | /directores/selectDirByIntervaloNac?fecha_in=...?fecha_fin=... | Devuelve una lista de los directores nacidos entre los años fecha_in y fecha_fin.
-
+    | | ?id_dir=... | Devuelve el director con ese id |
+    | | ?name=... | Devuelve una lista de los directores con ese fullnombre |
+    | | ?fecha_nac=... | Devuelve una lista de los directores nacidos en ese año |
+    | | ?intervalo_fecha_nac=x1-x2 | Devuelve una lista de los directores nacidos entre el año x1 y x2 |
+    | | ?fecha_muer=... | Devuelve una lista de los directores muertos en ese año |
+    | | ?intervalo_fecha_muer=x1-x2 | Devuelve una lista de los directores muertos entre el año x1 y x2 |
 
 * **Guionistas:**
 
@@ -65,11 +70,12 @@
     | GET        | /guionistas/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /guionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /guionistas/selectAll  |  Devuelve una lista de todos los guionistas|
-    | GET        | /guionistas/selectGuioByFechaNac?fecha_nac=... | Devuelve una lista de los guionistas nacidos en el año fecha_nac.
-    | GET        | /guionistas/selectGuioMuertos | Devuelve una lista de los guionistas que han muerto ya.
-    | GET        | /actores/selectGuioByIntervaloNac?fecha_in=...?fecha_fin=... | Devuelve una lista de los guionistas nacidos entre los años fecha_in y fecha_fin.
-
-
+    | | ?id_guio=... | Devuelve el guionista con ese id |
+    | | ?name=... | Devuelve una lista de los guionistas con ese fullnombre |
+    | | ?fecha_nac=... | Devuelve una lista de los guionistas nacidos en ese año |
+    | | ?intervalo_fecha_nac=x1-x2 | Devuelve una lista de los guionistas nacidos entre el año x1 y x2 |
+    | | ?fecha_muer=... | Devuelve una lista de los guionistas muertos en ese año |
+    | | ?intervalo_fecha_muer=x1-x2 | Devuelve una lista de los guionistas muertos entre el año x1 y x2 |
 
 * **Géneros:**
 
