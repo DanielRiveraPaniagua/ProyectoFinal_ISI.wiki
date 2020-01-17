@@ -26,8 +26,6 @@
     | | ?duracion=< d |  Devuelve una lista de todas las películas menores de esa duración ordenadas de mayor a menor.|
     | | ?duracion= d |  Devuelve una lista de todas las películas con esa duración.|
     | | ?duracion=> d1-d2 |  Devuelve una lista de todas las películas dentro del rango de duración de las peliculas(la duración1 a de ser menor que la duracion2) ordenadas de mayor a menor.|
-    | | ?mejorpelicula=año |  Devuelve la mejor pelicula de ese año.|
-    | | ?peorpelicula=año |  Devuelve la peor pelicula de ese año.|
     | | ?rating=r1-r2 |  Devuelve una lista de todas las películas dentro del rango de rating de las peliculas.|
     | | ?rating=<r1 |  Devuelve una lista de todas las películas menores al rating dado.|
     | | ?rating=>r1 |  Devuelve una lista de todas las películas mayores al rating dado.|
@@ -40,6 +38,7 @@
     | GET  | /peliculas/calificacion | Permite introducir una película y ver si es o no de adultos |
     | GET  | /peliculas/searchByGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
     | GET  | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
+    | GET  | /peliculas/filmoftheyear?year=año&score=best/worst  | Devuelve la mejor o peor pelicula de ese año. Si solo le metes el año te sale la mejor por defecto.|
 
 * **Actores:**
 
