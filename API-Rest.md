@@ -26,6 +26,12 @@
     | | ?duracion=< d |  Devuelve una lista de todas las películas menores de esa duración ordenadas de menor a mayor.|
     | | ?duracion= d |  Devuelve una lista de todas las películas con esa duración.|
     | | ?duracion=> d1-d2 |  Devuelve una lista de todas las películas dentro del rango de duración de las peliculas(la duración1 a de ser menor que la duracion2) ordenadas de menor a mayor.|
+    | | ?mejorpelicula=año |  Devuelve la mejor pelicula de ese año.|
+    | | ?peorpelicula=año |  Devuelve la peor pelicula de ese año.|
+    | | ?rating=r1-r2 |  Devuelve una lista de todas las películas dentro del rango de rating de las peliculas.|
+    | | ?rating=<r1 |  Devuelve una lista de todas las películas menores al rating dado.|
+    | | ?rating=>r1 |  Devuelve una lista de todas las películas mayores al rating dado.|
+    | | ?rating=r1 |  Devuelve una lista de todas las películas iguales al rating dado.|
     | GET  | /peliculas/ranking | Devuelve una lista de las 10 películas mejor valoradas y un formulario para elegir el tipo de filtro deseado (actor,director,guionista,genero o una combinación de varios de estos) |
     | | ?actor=x | Lista las películas ordenadas por ranking del actor x elegido por el usuario |
     | | ?director=x | Lista las películas ordenadas por ranking del director x elegido por el usuario |
