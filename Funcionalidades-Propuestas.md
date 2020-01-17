@@ -24,6 +24,9 @@
 
 * Según rango de duración introducido por el cliente, mostrar películas en ese rango de duración. Además el usuario puede obtener todas las peliculas con un tiempo dado.
 
+## Funcionalidad del ISSUE [#97](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/97)
+* filtrar las peliculas por la puntuación.La funcionalidad estaría en el end-point /peliculas/selectAll, y utilizariamos queries para filtrar por igual a esa puntuacion ?rating=x, filtrado por rango ?rating=5-8 , o con > y <.
+
 ## Funcionalidades que se propusieron [(27/11/2019)](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/27-11-2019)
 
 * Recomendaciones de películas en base a otras que le gustan a un usuario
