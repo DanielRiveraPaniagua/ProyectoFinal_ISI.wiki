@@ -40,6 +40,7 @@
     | GET  | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
     | GET  | /peliculas/filmoftheyear?year=año&score=best/worst  | Devuelve la mejor o peor pelicula de ese año. Si solo le metes el año te sale la mejor por defecto.|
     | GET  | /peliculas/filmsbymood?mood=triste/feliz/atrevido/indiferente/chill  | Devuelve una lista con hasta 20 peliculas pertenecientes a los generos asociados para el estado de animo introducido.|
+    | | /peliculas/filmsbymood |  Devuelve un formulario para poder meter el mood por el usuario, tras esto se redirigira al mood correspondiente.|
 
 * **Actores:**
 
