@@ -1,3 +1,9 @@
+## Funcionalidad del ISSUE [#88](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/88)
+* Información completa de actores, guionistas y directores.
+* Información completa de películas.
+* Adición de Actores cercanos y populares al actor buscado
+* Lista de películas con url a su página de información
+
 ## Funcionalidad del ISSUE [#72](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/issues/72)
 * Realizar un filtrado de los actores por su fecha de nacimiento.
 * Filtrar a los actores por su fecha de muerte, y así poder ver los que siguen vivos y los que no.
