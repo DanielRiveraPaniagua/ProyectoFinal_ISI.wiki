@@ -10,6 +10,6 @@ Nuestro servicio de **datos de película** cuenta con las siguientes funcionalid
 
 * **Información completa:** Se puede consultar la información completa contenida en la base de datos sobre actores, directores, guionistas y películas.
 
-* **Listar Actores, guionistas y directores:** En base a nombre, fecha de nacimiento o muerte.
+* **Listar Actores, guionistas y directores:** En base a nombre, fecha de nacimiento o muerte y titulo de película.
 
 Para más información de cómo usar nuestra aplicación consulta la [**API REST**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/API-Rest)
