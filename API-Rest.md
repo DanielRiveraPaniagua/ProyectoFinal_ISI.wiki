@@ -18,6 +18,7 @@
     | | ?actor=x | Lista todas las películas en las que ha participado x actor |
     | | ?director=x| Lista todas las películas dirigidas por x director |
     | | ?guionista=x| Lista todas las películas escritas por x guionista |
+    | | ?genero=x1&genero=x2 | Para poder meter varios géneros
     | | ?year=x |  Lista de todas las películas que sean del año x |
     | | ?year=x-y  |  Lista de todas las películas que sean del año x al año y (ambos incluidos) |
     | | ?idioma=x  |  Muestra las películas con el título en el idioma elegido, o el título por defecto si no está en ese idioma. Los idiomas integrados son ES (español), ES-ca (catalán), FR (francés), IT (italiano) y DE (alemán).|
@@ -98,6 +99,7 @@
     | GET        | /generos/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
     | POST       | /generos/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /generos/selectAll  | Devuelve una lista de todos los géneros|
+    | GET        | /generos/searchByGenero  |  De forma que se pueda elegir el género de la película
 
 * **PeliculasActores:**
 
