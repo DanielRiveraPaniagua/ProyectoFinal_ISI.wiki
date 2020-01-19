@@ -3,15 +3,16 @@
 * [**Requisitos Iniciales**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Requisitos-Iniciales)
 * [**Funcionalidades finales**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Funcionalidades-Finales)
 * **Documentación**
-    * [**Grafos en Java**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Grafos-Java)
+    * [**API Rest**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/API-Rest)
     * [**Formato los datos**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Formato-de-los-datos)
-    * [**Queries**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Queries)
+    * [**Descripción Funcionalidad Grafos**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Descripci%C3%B3n-Funcionalidad-Grafos)
     * [**Diagrama E/R**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/DiagramaEntidadRelación)
+* **Información Interna**
+    * [**Queries**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Queries)
     * [**Diagrama de arquitectura**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Diagrama-de-arquitectura-de-la-aplicacion)
     * [**DAO Pattern**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/DAO-Pattern)
-    * [**API Rest**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/API-Rest)
     * [**Estructura del servidor**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Estructura-del-servidor)
-    * [**Descripción Funcionalidad Grafos**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Descripci%C3%B3n-Funcionalidad-Grafos)
+    * [**Grafos en Java**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Grafos-Java)
     * [**Funcionalidades propuestas**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/Funcionalidades-Propuestas)
 * **Transcripciones**
     * [27/11/2019](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/27-11-2019)
