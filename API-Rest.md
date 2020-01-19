@@ -39,8 +39,11 @@
     | GET  | /peliculas/searchByGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
     | GET  | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
     | GET  | /peliculas/filmoftheyear?year=año&score=best/worst  | Devuelve la mejor o peor pelicula de ese año. Si solo le metes el año te sale la mejor por defecto.|
-    | GET  | /peliculas/filmsbymood?mood=triste/feliz/atrevido/indiferente/chill  | Devuelve una lista con hasta 20 peliculas pertenecientes a los generos asociados para el estado de animo introducido.|
-    | | /peliculas/filmsbymood |  Devuelve un formulario para poder meter el mood por el usuario, tras esto se redirigira al mood correspondiente.|
+    | GET | /peliculas/filmsbymood |  Formulario para poder meter el mood por el usuario, tras esto se redirigira al mood correspondiente.|    
+    | | ?mood=triste/feliz/atrevido/ indiferente/chill  | Devuelve una lista con hasta 20 peliculas pertenecientes a los géneros asociados para el estado de animo introducido.|
+    | GET | /peliculas/info | Formulario para introducir el nombre de una película y extraer su información completa |
+    | | ?id=x | Búsqueda en base al id |
+    | | ?titulo=x | Búsqueda en base al título |
 
 * **Actores:**
 
@@ -51,10 +54,10 @@
     | GET        | /actores/selectAll  |  Devuelve una lista de todos los actores|
     | | ?id_act=... | Devuelve el actor con ese id |
     | | ?name=... | Devuelve una lista de los actores con ese fullnombre |
-    | | ?fecha_nac=... | Devuelve una lista de los actores nacidos en ese año |
-    | | ?intervalo_fecha_nac=x1-x2 | Devuelve una lista de los actores nacidos entre el año x1 y x2 |
-    | | ?fecha_muer=... | Devuelve una lista de los actores muertos en ese año |
-    | | ?intervalo_fecha_muer=x1-x2 | Devuelve una lista de los actores muertos entre el año x1 y x2 |
+    | | ?fecha_nac=... | Devuelve una lista de los actores nacidos en ese año. Separando dos fechas con "-" busca un rango|
+    | | ?fecha_muer=... | Devuelve una lista de los actores muertos en ese año. Separando dos fechas con "-" busca un rango |
+    | | ?guionista=x | Actores que han trabajado con guionista x |
+    | | ?director=x | Actores que han trabajado con director x |
 
 * **Directores:**
 
@@ -65,24 +68,24 @@
     | GET        | /directores/selectAll  |  Devuelve una lista de todos los directores|
     | | ?id_dir=... | Devuelve el director con ese id |
     | | ?name=... | Devuelve una lista de los directores con ese fullnombre |
-    | | ?fecha_nac=... | Devuelve una lista de los directores nacidos en ese año |
-    | | ?intervalo_fecha_nac=x1-x2 | Devuelve una lista de los directores nacidos entre el año x1 y x2 |
-    | | ?fecha_muer=... | Devuelve una lista de los directores muertos en ese año |
-    | | ?intervalo_fecha_muer=x1-x2 | Devuelve una lista de los directores muertos entre el año x1 y x2 |
+    | | ?fecha_nac=... | Devuelve una lista de los directores nacidos en ese año. Separando dos fechas con "-" busca un rango |
+    | | ?fecha_muer=... | Devuelve una lista de los directores muertos en ese año. Separando dos fechas con "-" busca un rango |
+    | | ?actor=x | Directores que han trabajado con actor x |
+    | | ?guionista=x | Directores que han trabajado con guionista x |
 
 * **Guionistas:**
 
     | Método     | URL                 | Función    |
     | ---------- | ----------          | ---------- |
     | GET        | /guionistas/uploadTable?key=1234   | Devuelve un formulario que pide un archivo .txt, necesita la key puesta para que solo los que la conozcan puedan crear tablas |
-    | POST       | /guionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto 
-    | GET        | /guionistas/selectAll  |  Devuelve una lista de todos los guionistas|
+    | POST | /guionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto 
+    | GET | /guionistas/selectAll  |  Devuelve una lista de todos los guionistas|
     | | ?id_guio=... | Devuelve el guionista con ese id |
     | | ?name=... | Devuelve una lista de los guionistas con ese fullnombre |
-    | | ?fecha_nac=... | Devuelve una lista de los guionistas nacidos en ese año |
-    | | ?intervalo_fecha_nac=x1-x2 | Devuelve una lista de los guionistas nacidos entre el año x1 y x2 |
-    | | ?fecha_muer=... | Devuelve una lista de los guionistas muertos en ese año |
-    | | ?intervalo_fecha_muer=x1-x2 | Devuelve una lista de los guionistas muertos entre el año x1 y x2 |
+    | | ?fecha_nac=... | Devuelve una lista de los guionistas nacidos en ese año. Separando dos fechas con "-" busca un rango |
+    | | ?fecha_muer=... | Devuelve una lista de los guionistas muertos en ese año. Separando dos fechas con "-" busca un rango |
+    | | ?actor=x | Guionistas que han trabajado con actor x |
+    | | ?director=x | Guionistas que han trabajado con director x |
 
 * **Géneros:**
 
