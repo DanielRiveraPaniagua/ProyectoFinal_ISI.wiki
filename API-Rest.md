@@ -61,6 +61,7 @@
     | | ?guionista=x | Actores que han trabajado con guionista x |
     | | ?director=x | Actores que han trabajado con director x |
     | | ?titulo=x | Actores que han trabajado en la película x |
+    | GET        | /actores/selectActByCercania?actor=...&dist_max=...&factor=... | Devuelve la lista de actores clasificados por cercanía al actor seleccionado. El parámetro dist_max (dist_max > 0) indica la distancia a partir de la cuál se considerarán actores con porcentaje de similitud 0%. El parámetro factor (0 >= factor >= 1) indica el porcentaje de actores escogidos (en base a su popularidad) para cada porcentaje de similitud.
 
 * **Directores:**
 
