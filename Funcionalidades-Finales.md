@@ -12,4 +12,8 @@ Nuestro servicio de **datos de película** cuenta con las siguientes funcionalid
 
 * **Listar Actores, guionistas y directores:** En base a nombre, fecha de nacimiento o muerte y titulo de película.
 
+* **Géneros:** Se pueden consultar los diferentes géneros que tenemos para las películas.
+
+* **Películas por género:** En base al género o géneros elegidos por el usuario, mostrará las películas correspondientes, donde además se puede obtener el identificador de la película.
+
 Para más información de cómo usar nuestra aplicación consulta la [**API REST**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/API-Rest)
