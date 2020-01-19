@@ -53,7 +53,7 @@
     | POST       | /actores/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /actores/selectAll  |  Devuelve una lista de todos los actores|
     | | ?id_act=... | Devuelve el actor con ese id |
-    | | ?name=... | Devuelve una lista de los actores con ese fullnombre |
+    | | ?name=... | Devuelve una lista de los actores que empiezan por ese nombre |
     | | ?fecha_nac=... | Devuelve una lista de los actores nacidos en ese año. Separando dos fechas con "-" busca un rango|
     | | ?fecha_muer=... | Devuelve una lista de los actores muertos en ese año. Separando dos fechas con "-" busca un rango |
     | | ?guionista=x | Actores que han trabajado con guionista x |
@@ -67,7 +67,7 @@
     | POST       | /directores/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET        | /directores/selectAll  |  Devuelve una lista de todos los directores|
     | | ?id_dir=... | Devuelve el director con ese id |
-    | | ?name=... | Devuelve una lista de los directores con ese fullnombre |
+    | | ?name=... | Devuelve una lista de los directores que empiezan por ese nombre |
     | | ?fecha_nac=... | Devuelve una lista de los directores nacidos en ese año. Separando dos fechas con "-" busca un rango |
     | | ?fecha_muer=... | Devuelve una lista de los directores muertos en ese año. Separando dos fechas con "-" busca un rango |
     | | ?actor=x | Directores que han trabajado con actor x |
@@ -81,7 +81,7 @@
     | POST | /guionistas/upload   | Crear la tabla pero borra si existía para no crear conflicto 
     | GET | /guionistas/selectAll  |  Devuelve una lista de todos los guionistas|
     | | ?id_guio=... | Devuelve el guionista con ese id |
-    | | ?name=... | Devuelve una lista de los guionistas con ese fullnombre |
+    | | ?name=... | Devuelve una lista de los guionistas que empiezan por ese nombre |
     | | ?fecha_nac=... | Devuelve una lista de los guionistas nacidos en ese año. Separando dos fechas con "-" busca un rango |
     | | ?fecha_muer=... | Devuelve una lista de los guionistas muertos en ese año. Separando dos fechas con "-" busca un rango |
     | | ?actor=x | Guionistas que han trabajado con actor x |
