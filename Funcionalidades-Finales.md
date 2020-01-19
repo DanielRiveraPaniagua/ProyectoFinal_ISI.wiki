@@ -16,4 +16,6 @@ Nuestro servicio de **datos de película** cuenta con las siguientes funcionalid
 
 * **Películas por género:** En base al género o géneros elegidos por el usuario, mostrará las películas correspondientes, donde además se puede obtener el identificador de la película.
 
+* **Recomendación de actores:** Recomendación de actores en base a cercanía con el actor en concreto.
+
 Para más información de cómo usar nuestra aplicación consulta la [**API REST**](https://github.com/DanielRiveraPaniagua/ProyectoFinal_ISI/wiki/API-Rest)
