@@ -59,6 +59,7 @@
     | | ?fecha_muer=... | Devuelve una lista de los actores muertos en ese año. Separando dos fechas con "-" busca un rango |
     | | ?guionista=x | Actores que han trabajado con guionista x |
     | | ?director=x | Actores que han trabajado con director x |
+    | | ?titulo=x | Actores que han trabajado en la película x |
 
 * **Directores:**
 
@@ -73,6 +74,7 @@
     | | ?fecha_muer=... | Devuelve una lista de los directores muertos en ese año. Separando dos fechas con "-" busca un rango |
     | | ?actor=x | Directores que han trabajado con actor x |
     | | ?guionista=x | Directores que han trabajado con guionista x |
+    | | ?titulo=x | Directores que han trabajado en la película x |
 
 * **Guionistas:**
 
@@ -87,6 +89,7 @@
     | | ?fecha_muer=... | Devuelve una lista de los guionistas muertos en ese año. Separando dos fechas con "-" busca un rango |
     | | ?actor=x | Guionistas que han trabajado con actor x |
     | | ?director=x | Guionistas que han trabajado con director x |
+    | | ?titulo=x | Guionistas que han trabajado en la película x |
 
 * **Géneros:**
 
