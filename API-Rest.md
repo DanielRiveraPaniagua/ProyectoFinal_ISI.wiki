@@ -64,7 +64,9 @@
     | GET        | /actores/selectActByCercania?actor=... | Devuelve la lista de actores clasificados por cercanía al actor seleccionado |
     | | ?dist_max = ... | Indica la distancia a partir de la cuál se considerarán actores con porcentaje de similitud 0% (dist_max > 0) |
     | | ?factor = ... | Indica el porcentaje de actores escogidos (en base a su popularidad) para cada porcentaje de similitud (0 >= factor >= 1) |
-
+    | GET | /actores/info | Formulario para introducir el nombre de un actor y extraer su información completa |
+    | | ?id=x | Búsqueda en base al id |
+    | | ?nombre=x | Búsqueda en base al nombre |
 
 * **Directores:**
 
@@ -80,6 +82,9 @@
     | | ?actor=x | Directores que han trabajado con actor x |
     | | ?guionista=x | Directores que han trabajado con guionista x |
     | | ?titulo=x | Directores que han trabajado en la película x |
+      | GET | /actores/info | Formulario para introducir el nombre de un actor y extraer su información completa |
+    | | ?id=x | Búsqueda en base al id |
+    | | ?nombre=x | Búsqueda en base al nombre |
 
 * **Guionistas:**
 
@@ -95,6 +100,9 @@
     | | ?actor=x | Guionistas que han trabajado con actor x |
     | | ?director=x | Guionistas que han trabajado con director x |
     | | ?titulo=x | Guionistas que han trabajado en la película x |
+      | GET | /actores/info | Formulario para introducir el nombre de un actor y extraer su información completa |
+    | | ?id=x | Búsqueda en base al id |
+    | | ?nombre=x | Búsqueda en base al nombre |
 
 * **Géneros:**
 
