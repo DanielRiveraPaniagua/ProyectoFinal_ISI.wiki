@@ -38,8 +38,6 @@
     | | ?guionista=x | Lista las películas ordenadas por ranking del guionista x elegido por el usuario |
     | | ?genero=x | Devuelve una lista de las películas ordenadas por ranking del género x elegido por el usuario |
     | GET  | /peliculas/calificacion | Permite introducir una película y ver si es o no de adultos |
-    | GET  | /peliculas/searchByGenero  | Muestra los diferentes géneros obtenidos en la base de datos y envía un formulario con la opción correcta  |
-    | GET  | /peliculas/filmsByGenero  | Devuelve una lista de las películas según el género elegido por el usuario |
     | GET  | /peliculas/filmoftheyear?year=año&score=best/worst  | Devuelve la mejor o peor pelicula de ese año. Si solo le metes el año te sale la mejor por defecto.|
     | GET | /peliculas/filmsbymood |  Formulario para poder meter el mood por el usuario, tras esto se redirigira al mood correspondiente.|    
     | | ?mood=triste/feliz/atrevido/ indiferente/chill  | Devuelve una lista con hasta 20 peliculas pertenecientes a los géneros asociados para el estado de animo introducido.|
@@ -82,7 +80,7 @@
     | | ?actor=x | Directores que han trabajado con actor x |
     | | ?guionista=x | Directores que han trabajado con guionista x |
     | | ?titulo=x | Directores que han trabajado en la película x |
-      | GET | /actores/info | Formulario para introducir el nombre de un actor y extraer su información completa |
+    | GET | /actores/info | Formulario para introducir el nombre de un actor y extraer su información completa |
     | | ?id=x | Búsqueda en base al id |
     | | ?nombre=x | Búsqueda en base al nombre |
 
@@ -100,7 +98,7 @@
     | | ?actor=x | Guionistas que han trabajado con actor x |
     | | ?director=x | Guionistas que han trabajado con director x |
     | | ?titulo=x | Guionistas que han trabajado en la película x |
-      | GET | /actores/info | Formulario para introducir el nombre de un actor y extraer su información completa |
+    | GET | /actores/info | Formulario para introducir el nombre de un actor y extraer su información completa |
     | | ?id=x | Búsqueda en base al id |
     | | ?nombre=x | Búsqueda en base al nombre |
 
