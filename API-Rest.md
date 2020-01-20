@@ -31,6 +31,9 @@
     | | ?rating=>r1 |  Devuelve una lista de todas las películas mayores al rating dado.|
     | | ?rating=r1 |  Devuelve una lista de todas las películas iguales al rating dado.|
     | | ?order=x | Devuelve la lista de las películas ordenadas por el criterio que el usuario quiera (titulo, año, duracion, rating, nvotos) |
+    | | ?format=json |  Devuelve una lista de todas las películas en formato JSON.|
+    | | ?format=links |  Devuelve una lista de todas las películas con hipervinculos que enlazan a /peliculas/info.|
+    | | ?rating=r1 |  Devuelve una lista de todas las películas iguales al rating dado.|
     | GET  | /peliculas/ranking | Devuelve una lista de las 10 películas mejor valoradas y un formulario para elegir el tipo de filtro deseado (actor,director,guionista,genero o una combinación de varios de estos) |
     | | ?actor=x | Lista las películas ordenadas por ranking del actor x elegido por el usuario |
     | | ?director=x | Lista las películas ordenadas por ranking del director x elegido por el usuario |
