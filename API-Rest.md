@@ -30,6 +30,10 @@
     | | ?rating=<r1 |  Devuelve una lista de todas las películas menores al rating dado.|
     | | ?rating=>r1 |  Devuelve una lista de todas las películas mayores al rating dado.|
     | | ?rating=r1 |  Devuelve una lista de todas las películas iguales al rating dado.|
+    | | ?nvotos=> n1 |  Devuelve una lista de todas las películas mayores de ese número de votos ordenadas de mayor a menor.|
+    | | ?nvotos=< n1 |  Devuelve una lista de todas las películas menores de ese número de votos ordenadas de mayor a menor.|
+    | | ?nvotos= n1 |  Devuelve una lista de todas las películas con ese número de votos.|
+    | | ?nvotos=> n1-n2 |  Devuelve una lista de todas las películas dentro del rango de número de votos de las peliculas(el n1 a de ser menor que el n2) ordenadas de mayor a menor.|
     | | ?order=x | Devuelve la lista de las películas ordenadas por el criterio que el usuario quiera (titulo, año, duracion, rating, nvotos) |
     | | ?format=json |  Devuelve una lista de todas las películas en formato JSON.|
     | | ?format=links |  Devuelve una lista de todas las películas con hipervinculos que enlazan a /peliculas/info.|
